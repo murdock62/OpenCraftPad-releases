@@ -1,2 +1,2 @@
 # OpenCraftPad-releases
-Dépot de diffusion de la solution OpenCraftPad
+Dépôt de diffusion de la solution OpenCraftPad
